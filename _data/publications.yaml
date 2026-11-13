@@ -14,14 +14,6 @@ papers:
     paper_pdf: "https://arxiv.org/abs/2605.27851"
     selected: y
 
-  - title: "NOLLI: A Difficulty-Calibrated Puzzle Benchmark for Diagnosing the English-Korean Performance Gap"
-    authors: "<b>Dasol Choi*</b>, Joonyong Park*, Daegon Yu, Soo Yong Kim, Youngsook Song, Seunghyeok Hong"
-    venue: "Under review"
-    paper_pdf: "https://arxiv.org/abs/2608.04397"
-    code: "https://github.com/HAE-RAE/NOLLI"
-    dataset: "https://huggingface.co/datasets/HAERAE-HUB/NOLLI"
-    selected: y
-
   - title: "When Good Sounds Go Adversarial: Jailbreaking Audio-Language Models with Benign Inputs"
     authors: "Hiskias Dingeto*, Taeyoun Kwon*, <b>Dasol Choi</b>*, Bodam Kim, DongGeon Lee, Haon Park, JaeHoon Lee, Jongho Shin"
     venue: "Under review"
@@ -30,6 +22,14 @@ papers:
     selected: y
 
   # ---------- Conference & journal papers ----------
+  - title: "NOLLI: A Difficulty-Calibrated Puzzle Benchmark for Diagnosing the English-Korean Performance Gap"
+    authors: "<b>Dasol Choi*</b>, Joonyong Park*, Daegon Yu, Soo Yong Kim, Youngsook Song, Seunghyeok Hong"
+    venue: "EACL 2027"
+    paper_pdf: "https://arxiv.org/abs/2608.04397"
+    code: "https://github.com/HAE-RAE/NOLLI"
+    dataset: "https://huggingface.co/datasets/HAERAE-HUB/NOLLI"
+    selected: y
+
   - title: "XL-SafetyBench: A Country-Grounded Cross-Cultural Benchmark for LLM Safety and Cultural Sensitivity"
     authors: "<b>Dasol Choi</b>, Eugenia Kim, Jaewon Noh, Sang Seo, Eunmi Kim, Myunggyo Oh, Yunjin Park, Brigitta Jesica Kartono, Josef Pichlmeier, Helena Berndt, Sai Krishna Mendu, Glenn Johannes Tungka, Özlem Gökçe, Suresh Gehlot, Katherine Pratt, Amanda Minnich, Haon Park"
     venue: "NeurIPS 2026 (Evaluations & Datasets Track)"
