@@ -7,7 +7,7 @@ layout: default
   <p>
     Hello! I'm a Principal Researcher at
     <a href="https://aim-intelligence.com" target="_blank">AIM Intelligence</a>,
-    where I lead evaluation work on the safety and reliability of language and multimodal models.
+    where I lead evaluation work on the safety and reliability of language, multimodal, and embodied AI models.
     I'm also an active researcher at
     <a href="https://huggingface.co/HAERAE-HUB" target="_blank">HAE-RAE</a>,
     an open-source community focused on Korean NLP.
@@ -15,11 +15,13 @@ layout: default
     <a href="https://digitalanalytics.yonsei.ac.kr/digital_analytics/index.do" target="_blank">Yonsei University</a>.
   </p>
   <p>
-    My research spans <b>safety evaluation, alignment, bias mitigation, and adversarial robustness</b> across multimodal and language models.
-    The through-line is a single question: how much can we actually trust the AI systems we increasingly rely on,
-    and how do we make them more dependable in real-world use?
-    I'm also passionate about research community building, from organizing workshops and an AI safety event series
-    in San Francisco to open-source research collaborations.
+    My research spans <b>safety evaluation, alignment, bias mitigation, and adversarial robustness</b>,
+    and I have been first author on papers at NeurIPS, ACL, ECCV, AAAI, EACL, and WACV.
+    What ties this work together is one question: how much can we actually trust the AI systems we increasingly rely on?
+  </p>
+  <p>
+    I'm also passionate about building research communities, from organizing workshops and an AI safety event series
+    in San Francisco to open-source collaborations.
   </p>
 </div>
 
@@ -107,53 +109,23 @@ layout: default
 
   {% assign selected_papers = site.data.publications.papers | where: "selected", "y" %}
 
-  <h5 style="font-size: 2.0rem;">Preprints</h5>
+  <h5 style="font-size: 2.0rem;">Selected Publications</h5>
+  {% assign featured_papers = selected_papers | where_exp: "paper", "paper.featured" | sort: "featured" %}
+  {% for paper in featured_papers %}
+    {% include paper.html paper=paper %}
+  {% endfor %}
+
+  <h5 style="font-size: 2.0rem;">More Conference &amp; Journal Papers</h5>
   {% for paper in selected_papers %}
-    {% if paper.venue == "Under review" %}
-    <div class="paper">
-      <p class="title"><b>{{ paper.title }}</b></p>
-      <p>{{ paper.authors }}</p>
-      <p><i>{{ paper.venue }}</i></p>
-      <div class="paper-buttons">
-        {% if paper.paper_pdf %}
-          <a class="button" href="{{ paper.paper_pdf }}" target="_blank">Paper</a>
-        {% endif %}
-        {% if paper.code %}
-          <a class="button" href="{{ paper.code }}" target="_blank">Code</a>
-        {% endif %}
-        {% if paper.dataset %}
-          <a class="button" href="{{ paper.dataset }}" target="_blank">Dataset</a>
-        {% endif %}
-        {% if paper.huggingface %}
-          <a class="button" href="{{ paper.huggingface }}" target="_blank">Hugging Face</a>
-        {% endif %}
-      </div>
-    </div>
+    {% if paper.venue != "Under review" and paper.featured == nil %}
+      {% include paper.html paper=paper %}
     {% endif %}
   {% endfor %}
 
-  <h5 style="font-size: 2.0rem;">Conference &amp; Journal Papers</h5>
+  <h5 style="font-size: 2.0rem;">Preprints</h5>
   {% for paper in selected_papers %}
-    {% if paper.venue != "Under review" %}
-    <div class="paper">
-      <p class="title"><b>{{ paper.title }}</b></p>
-      <p>{{ paper.authors }}</p>
-      <p><i>{{ paper.venue }}</i></p>
-      <div class="paper-buttons">
-        {% if paper.paper_pdf %}
-          <a class="button" href="{{ paper.paper_pdf }}" target="_blank">Paper</a>
-        {% endif %}
-        {% if paper.code %}
-          <a class="button" href="{{ paper.code }}" target="_blank">Code</a>
-        {% endif %}
-        {% if paper.dataset %}
-          <a class="button" href="{{ paper.dataset }}" target="_blank">Dataset</a>
-        {% endif %}
-        {% if paper.huggingface %}
-          <a class="button" href="{{ paper.huggingface }}" target="_blank">Hugging Face</a>
-        {% endif %}
-      </div>
-    </div>
+    {% if paper.venue == "Under review" %}
+      {% include paper.html paper=paper %}
     {% endif %}
   {% endfor %}
 </div>
