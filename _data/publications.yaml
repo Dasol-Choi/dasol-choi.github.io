@@ -24,7 +24,7 @@ papers:
     selected: y
 
   # ---------- Conference & journal papers ----------
-  - title: "NOLLI: A Difficulty-Calibrated Puzzle Benchmark for Diagnosing the English-Korean Performance Gap"
+  - title: "NOLLI: A Difficulty-Calibrated English–Korean Puzzle Benchmark"
     authors: "<b>Dasol Choi*</b>, Joonyong Park*, Daegon Yu, Soo Yong Kim, Youngsook Song, Seunghyeok Hong"
     venue: "EACL 2027"
     paper_pdf: "https://arxiv.org/abs/2608.04397"
