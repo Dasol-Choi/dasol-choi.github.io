@@ -9,10 +9,9 @@ papers:
     selected: y
 
   - title: "When Context Flips, Safety Breaks: Diagnosing Brittle Safety in Aligned Language Models"
-    authors: "<b>Dasol Choi*</b>, Alex Kwon*"
+    authors: "<b>Dasol Choi*</b>&dagger;, Alex Kwon*"
     venue: "Under review"
     paper_pdf: "https://arxiv.org/abs/2605.27851"
-    role: "Co-first author"
     selected: y
 
   - title: "When Good Sounds Go Adversarial: Jailbreaking Audio-Language Models with Benign Inputs"
@@ -20,7 +19,6 @@ papers:
     venue: "Under review"
     paper_pdf: "https://arxiv.org/abs/2508.03365"
     code: "https://github.com/AIM-Intelligence/WhisperInject"
-    role: "Co-first author"
     selected: y
 
   # ---------- Conference & journal papers ----------
@@ -30,7 +28,6 @@ papers:
     paper_pdf: "https://arxiv.org/abs/2608.04397"
     code: "https://github.com/HAE-RAE/NOLLI"
     dataset: "https://huggingface.co/datasets/HAERAE-HUB/NOLLI"
-    role: "Co-first author"
     featured: 5
     selected: y
 
@@ -40,7 +37,6 @@ papers:
     paper_pdf: "https://arxiv.org/abs/2605.05662"
     code: "https://github.com/AIM-Intelligence/XL-SafetyBench"
     dataset: "https://huggingface.co/datasets/AIM-Intelligence/XL-SafetyBench"
-    role: "First author"
     featured: 1
     selected: y
 
@@ -49,17 +45,15 @@ papers:
     venue: "ECCV 2026"
     paper_pdf: "https://arxiv.org/abs/2508.03483"
     code: "https://github.com/Dasol-Choi/soda-framework"
-    role: "First author"
     featured: 3
     selected: y
 
   - title: "COMPASS: A Framework for Evaluating Organization-Specific Policy Alignment in LLMs"
     authors: "<b>Dasol Choi*</b>, DongGeon Lee*, Brigitta Jesica Kartono*, Helena Berndt, Haon Park, Hwanjo Yu, Minsuk Kahng"
-    venue: "ACL 2026"
+    venue: "ACL 2026 (Main)"
     paper_pdf: "https://arxiv.org/abs/2601.01836"
     code: "https://github.com/AIM-Intelligence/COMPASS"
     dataset: "https://huggingface.co/datasets/AIM-Intelligence/COMPASS-Policy-Alignment-Testbed-Dataset"
-    role: "Co-first author"
     featured: 2
     selected: y
 
@@ -69,7 +63,6 @@ papers:
     paper_pdf: "https://arxiv.org/abs/2601.06165"
     code: "https://github.com/HAE-RAE/HAERAE-VISION"
     dataset: "https://huggingface.co/datasets/HAERAE-HUB/HAERAE-VISION"
-    role: "Co-first author"
     featured: 4
     selected: y
 
@@ -78,7 +71,6 @@ papers:
     venue: "LREC 2026"
     paper_pdf: "https://arxiv.org/abs/2503.22968"
     code: "https://github.com/HAE-RAE/haerae-evaluation-toolkit"
-    role: "Co-first author"
     selected: y
 
   - title: "Pushing on Multilingual Reasoning Models with Language-Mixed Chain-of-Thought"
@@ -94,14 +86,12 @@ papers:
     paper_pdf: "https://arxiv.org/abs/2505.15367"
     code: "https://github.com/Dasol-Choi/VERI-Emergency"
     dataset: "https://huggingface.co/datasets/Dasool/VERI-Emergency"
-    role: "First author"
     selected: y
 
   - title: "LLM-Based Medical Document Evaluation: Integrating Human Expert Insights"
     authors: "Junhyuk Seo*, <b>Dasol Choi*</b>, Wonchul Cha, Taerim Kim"
     venue: "MedInfo 2025 (Best Student Paper Award)"
     paper_pdf: "https://pubmed.ncbi.nlm.nih.gov/40776013/"
-    role: "Co-first author"
     selected: y
 
   - title: "Distribution-Level Feature Distancing for Machine Unlearning: Towards a Better Trade-off Between Model Utility and Forgetting"
@@ -109,14 +99,12 @@ papers:
     venue: "AAAI 2025"
     paper_pdf: "https://arxiv.org/abs/2409.14747"
     code: "https://github.com/Dasol-Choi/DLFD"
-    role: "First author"
     selected: y
 
   - title: "Evaluation Framework of Large Language Models in Medical Documentation: Development and Usability Study"
     authors: "Junhyuk Seo*, <b>Dasol Choi*</b>, Wonchul Cha, Haanju Yoo, Namkee Oh, Yongjin Yi, Gyehwa Lee, Edward Choi, Taerim Kim"
     venue: "JMIR 2024"
     paper_pdf: "https://www.jmir.org/2024/1/e58329/"
-    role: "Co-first author"
     selected: y
 
   - title: "NRT-Bench: Benchmarking Multi-Turn Red-Teaming of LLM Operator Agents in Safety-Critical Control Rooms"
