@@ -113,15 +113,9 @@ layout: default
 
   {% assign selected_papers = site.data.publications.papers | where: "selected", "y" %}
 
-  <h5 style="font-size: 2.0rem;">Selected Publications</h5>
-  {% assign featured_papers = selected_papers | where_exp: "paper", "paper.featured" | sort: "featured" %}
-  {% for paper in featured_papers %}
-    {% include paper.html paper=paper %}
-  {% endfor %}
-
-  <h5 style="font-size: 2.0rem;">More Conference &amp; Journal Papers</h5>
+  <h5 style="font-size: 2.0rem;">Conference &amp; Journal Papers</h5>
   {% for paper in selected_papers %}
-    {% if paper.venue != "Under review" and paper.featured == nil %}
+    {% if paper.venue != "Under review" %}
       {% include paper.html paper=paper %}
     {% endif %}
   {% endfor %}

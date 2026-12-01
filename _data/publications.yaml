@@ -8,7 +8,15 @@ papers:
     dataset: "https://huggingface.co/datasets/AIM-Intelligence/EgoSafetyBench"
     selected: y
 
-  # ---------- Conference & journal papers ----------
+  # ---------- Conference & journal papers (newest conference first) ----------
+  - title: "NOLLI: A Difficulty-Calibrated English–Korean Puzzle Benchmark"
+    authors: "<b>Dasol Choi*</b>, Joonyong Park*, Daegon Yu, Soo Yong Kim, Youngsook Song, Seunghyeok Hong"
+    venue: "EACL 2027"
+    paper_pdf: "https://arxiv.org/abs/2608.04397"
+    code: "https://github.com/HAE-RAE/NOLLI"
+    dataset: "https://huggingface.co/datasets/HAERAE-HUB/NOLLI"
+    selected: y
+
   - title: "When Context Flips, Safety Breaks: Diagnosing Brittle Safety in Aligned Language Models"
     authors: "<b>Dasol Choi*</b>&dagger;, Alex Kwon*"
     venue: "AAAI 2027 (AI Alignment Track)"
@@ -22,22 +30,12 @@ papers:
     code: "https://github.com/AIM-Intelligence/WhisperInject"
     selected: y
 
-  - title: "NOLLI: A Difficulty-Calibrated English–Korean Puzzle Benchmark"
-    authors: "<b>Dasol Choi*</b>, Joonyong Park*, Daegon Yu, Soo Yong Kim, Youngsook Song, Seunghyeok Hong"
-    venue: "EACL 2027"
-    paper_pdf: "https://arxiv.org/abs/2608.04397"
-    code: "https://github.com/HAE-RAE/NOLLI"
-    dataset: "https://huggingface.co/datasets/HAERAE-HUB/NOLLI"
-    featured: 5
-    selected: y
-
   - title: "XL-SafetyBench: A Country-Grounded Cross-Cultural Benchmark for LLM Safety and Cultural Sensitivity"
     authors: "<b>Dasol Choi</b>&dagger;, Eugenia Kim, Jaewon Noh, Sang Seo, Eunmi Kim, Myunggyo Oh, Yunjin Park, Brigitta Jesica Kartono, Josef Pichlmeier, Helena Berndt, Sai Krishna Mendu, Glenn Johannes Tungka, Özlem Gökçe, Suresh Gehlot, Katherine Pratt, Amanda Minnich, Haon Park&dagger;"
     venue: "NeurIPS 2026 (Evaluations & Datasets Track)"
     paper_pdf: "https://arxiv.org/abs/2605.05662"
     code: "https://github.com/AIM-Intelligence/XL-SafetyBench"
     dataset: "https://huggingface.co/datasets/AIM-Intelligence/XL-SafetyBench"
-    featured: 1
     selected: y
 
   - title: "When Cars Have Stereotypes: Auditing Demographic Bias in Objects from Text-to-Image Models"
@@ -45,7 +43,6 @@ papers:
     venue: "ECCV 2026"
     paper_pdf: "https://arxiv.org/abs/2508.03483"
     code: "https://github.com/Dasol-Choi/soda-framework"
-    featured: 3
     selected: y
 
   - title: "COMPASS: A Framework for Evaluating Organization-Specific Policy Alignment in LLMs"
@@ -54,7 +51,6 @@ papers:
     paper_pdf: "https://arxiv.org/abs/2601.01836"
     code: "https://github.com/AIM-Intelligence/COMPASS"
     dataset: "https://huggingface.co/datasets/AIM-Intelligence/COMPASS-Policy-Alignment-Testbed-Dataset"
-    featured: 2
     selected: y
 
   - title: "What Users Leave Unsaid: Under-Specified Queries Limit Vision-Language Models"
@@ -63,7 +59,6 @@ papers:
     paper_pdf: "https://arxiv.org/abs/2601.06165"
     code: "https://github.com/HAE-RAE/HAERAE-VISION"
     dataset: "https://huggingface.co/datasets/HAERAE-HUB/HAERAE-VISION"
-    featured: 4
     selected: y
 
   - title: "Redefining Evaluation Standards: A Unified Framework for Evaluating the Korean Capabilities of Language Models"
@@ -117,7 +112,7 @@ papers:
     authors: "Hyunwoo Ko*, Guijin Son*, <b>Dasol Choi*</b>"
     venue: "MRL@EMNLP 2025"
     paper_pdf: "https://arxiv.org/abs/2501.02448"
-    selected: n    
+    selected: n
 
   - title: "Ko-PIQA: A Korean Physical Commonsense Reasoning Dataset with Cultural Context"
     authors: "<b>Dasol Choi*</b>, Jungwhan Kim*, Guijin Son"
