@@ -9,14 +9,6 @@ papers:
     selected: y
 
   # ---------- Conference & journal papers (newest conference first) ----------
-  - title: "NOLLI: A Difficulty-Calibrated English–Korean Puzzle Benchmark"
-    authors: "<b>Dasol Choi*</b>, Joonyong Park*, Daegon Yu, Soo Yong Kim, Youngsook Song, Seunghyeok Hong"
-    venue: "EACL 2027"
-    paper_pdf: "https://arxiv.org/abs/2608.04397"
-    code: "https://github.com/HAE-RAE/NOLLI"
-    dataset: "https://huggingface.co/datasets/HAERAE-HUB/NOLLI"
-    selected: y
-
   - title: "When Context Flips, Safety Breaks: Diagnosing Brittle Safety in Aligned Language Models"
     authors: "<b>Dasol Choi*</b>&dagger;, Alex Kwon*"
     venue: "AAAI 2027 (AI Alignment Track)"
@@ -28,6 +20,14 @@ papers:
     venue: "AAAI 2027 (AI Alignment Track)"
     paper_pdf: "https://arxiv.org/abs/2508.03365"
     code: "https://github.com/AIM-Intelligence/WhisperInject"
+    selected: y
+
+  - title: "NOLLI: A Difficulty-Calibrated English–Korean Puzzle Benchmark"
+    authors: "<b>Dasol Choi*</b>, Joonyong Park*, Daegon Yu, Soo Yong Kim, Youngsook Song, Seunghyeok Hong"
+    venue: "EACL 2027"
+    paper_pdf: "https://arxiv.org/abs/2608.04397"
+    code: "https://github.com/HAE-RAE/NOLLI"
+    dataset: "https://huggingface.co/datasets/HAERAE-HUB/NOLLI"
     selected: y
 
   - title: "XL-SafetyBench: A Country-Grounded Cross-Cultural Benchmark for LLM Safety and Cultural Sensitivity"
