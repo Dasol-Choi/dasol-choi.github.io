@@ -128,7 +128,6 @@ layout: default
         <span class="show-fewer">Show fewer publications</span>
       </summary>
 
-      <h5 style="font-size: 2.0rem;">Other Conference &amp; Journal Papers</h5>
       {% for paper in selected_papers %}
         {% unless paper.featured or paper.venue == "Under review" %}
           {% include paper.html paper=paper %}
