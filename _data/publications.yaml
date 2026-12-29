@@ -9,18 +9,20 @@ papers:
     selected: y
 
   # ---------- Conference & journal papers (newest conference first) ----------
-  - title: "When Context Flips, Safety Breaks: Diagnosing Brittle Safety in Aligned Language Models"
-    authors: "<b>Dasol Choi*</b>&dagger;, Alex Kwon*"
-    venue: "AAAI 2027 (AI Alignment Track)"
-    paper_pdf: "https://arxiv.org/abs/2605.27851"
-    selected: y
-
   - title: "When Good Sounds Go Adversarial: Jailbreaking Audio-Language Models with Benign Inputs"
     authors: "<b>Dasol Choi*</b>, Hiskias Dingeto*, Taeyoun Kwon*, Bodam Kim, DongGeon Lee, Haon Park, JaeHoon Lee, Jongho Shin"
     venue: "AAAI 2027 (AI Alignment Track)"
     paper_pdf: "https://arxiv.org/abs/2508.03365"
     code: "https://github.com/AIM-Intelligence/WhisperInject"
     selected: y
+    featured: true
+
+  - title: "When Context Flips, Safety Breaks: Diagnosing Brittle Safety in Aligned Language Models"
+    authors: "<b>Dasol Choi*</b>&dagger;, Alex Kwon*"
+    venue: "AAAI 2027 (AI Alignment Track)"
+    paper_pdf: "https://arxiv.org/abs/2605.27851"
+    selected: y
+    featured: true
 
   - title: "NOLLI: A Difficulty-Calibrated English–Korean Puzzle Benchmark"
     authors: "<b>Dasol Choi*</b>, Joonyong Park*, Daegon Yu, Soo Yong Kim, Youngsook Song, Seunghyeok Hong"
@@ -37,6 +39,7 @@ papers:
     code: "https://github.com/AIM-Intelligence/XL-SafetyBench"
     dataset: "https://huggingface.co/datasets/AIM-Intelligence/XL-SafetyBench"
     selected: y
+    featured: true
 
   - title: "When Cars Have Stereotypes: Auditing Demographic Bias in Objects from Text-to-Image Models"
     authors: "<b>Dasol Choi</b>, Jihwan Lee, Minjae Lee, Minsuk Kahng"
@@ -44,6 +47,7 @@ papers:
     paper_pdf: "https://arxiv.org/abs/2508.03483"
     code: "https://github.com/Dasol-Choi/soda-framework"
     selected: y
+    featured: true
 
   - title: "COMPASS: A Framework for Evaluating Organization-Specific Policy Alignment in LLMs"
     authors: "<b>Dasol Choi*</b>, DongGeon Lee*, Brigitta Jesica Kartono*, Helena Berndt, Haon Park, Hwanjo Yu, Minsuk Kahng"
@@ -52,6 +56,7 @@ papers:
     code: "https://github.com/AIM-Intelligence/COMPASS"
     dataset: "https://huggingface.co/datasets/AIM-Intelligence/COMPASS-Policy-Alignment-Testbed-Dataset"
     selected: y
+    featured: true
 
   - title: "What Users Leave Unsaid: Under-Specified Queries Limit Vision-Language Models"
     authors: "<b>Dasol Choi*</b>, Guijin Son*, Hanwool Lee*, Minhyuk Kim, Hyunwoo Ko, Taebin Lim, Eungyeol Ahn, Jungwhan Kim, Seunghyeok Hong, Youngsook Song"
@@ -82,6 +87,7 @@ papers:
     code: "https://github.com/Dasol-Choi/VERI-Emergency"
     dataset: "https://huggingface.co/datasets/Dasool/VERI-Emergency"
     selected: y
+    featured: true
 
   - title: "LLM-Based Medical Document Evaluation: Integrating Human Expert Insights"
     authors: "Junhyuk Seo*, <b>Dasol Choi*</b>, Wonchul Cha, Taerim Kim"
