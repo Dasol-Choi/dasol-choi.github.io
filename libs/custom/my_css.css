@@ -6,6 +6,23 @@ h4 {
   margin-top: 60px;
   margin-bottom: 60px; 
   text-align: left; }
+.profile-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 2rem min(5.4vw, 58px); }
+.profile-photo {
+  width: min(26vw, 280px);
+  height: auto;
+  border-radius: 1rem; }
+.profile-row .main-description {
+  flex: 1 1 33rem;
+  min-width: 0;
+  overflow-wrap: anywhere; }
+.profile-links {
+  display: flex;
+  flex-wrap: wrap;
+  column-gap: min(5%, 24px); }
 .main-description h1 {
   margin-bottom: 0px; }
 .main-description p {
@@ -14,6 +31,24 @@ h4 {
   color: #646464;
   font-size: 22px;
   margin-top: 5px; }
+.more-publications summary {
+  display: list-item;
+  width: fit-content;
+  padding: 0.8rem 1.4rem;
+  border: 1px solid #bbb;
+  border-radius: 4px;
+  color: #444;
+  font-weight: 600;
+  cursor: pointer; }
+.more-publications summary:hover,
+.more-publications summary:focus-visible {
+  border-color: #387531;
+  color: #387531; }
+.more-publications[open] summary {
+  margin-bottom: 2rem; }
+.more-publications[open] .show-all,
+.more-publications:not([open]) .show-fewer {
+  display: none; }
 .paper {
   margin-bottom: 20px }
 .paper .title {
