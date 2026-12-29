@@ -21,7 +21,7 @@
   –––––––––––––––––––––––––––––––––––––––––––––––––– -->
   <link rel="stylesheet" href={{ "/libs/external/skeleton/normalize.css" | prepend: site.baseurl }}>
   <link rel="stylesheet" href={{ "/libs/external/skeleton/skeleton.css" | prepend: site.baseurl }}>
-  <link rel="stylesheet" href="{{ "/libs/custom/my_css.css" | prepend: site.baseurl }}?v=3">
+  <link rel="stylesheet" href="{{ "/libs/custom/my_css.css" | prepend: site.baseurl }}?v=4">
 
   <!-- JQuery
   –––––––––––––––––––––––––––––––––––––––––––––––––– -->
@@ -62,33 +62,31 @@
   <div class="container">
 
     <section class="header">
-      <div class="row">
-        <div class="four columns">
-          <div><img class="u-max-full-width" style="border-radius: 1rem; max-width: 280px;" src='{{ site.baseurl }}{{ site.data.main_info.profile_pic }}'></div>
-        </div>
-        <div class="seven columns offset-by-one main-description" style="padding-top: 2rem;">
+      <div class="profile-row">
+        <img class="profile-photo" src='{{ site.baseurl }}{{ site.data.main_info.profile_pic }}' alt="{{ site.data.main_info.name }}">
+        <div class="main-description">
             <h1 style="font-size: 4rem;">{{ site.data.main_info.name }}</h1>
             <p style="font-size: 1.8rem;">{{ site.data.main_info.title }}</p>
             <p style="font-size: 1.8rem;">{{ site.data.main_info.subtitle }}</p>
             <p style="font-size: 1.8rem;">{{ site.data.main_info.email }}</p>
-            <p>
-              <span onclick="window.open('{{ site.data.main_info.cv }}')" style="cursor: pointer; margin-right: 20px;">
+            <p class="profile-links">
+              <span onclick="window.open('{{ site.data.main_info.cv }}')" style="cursor: pointer;">
                 <i class="fa ai ai-cv-square" aria-hidden="true" style="font-size: 4rem;"></i>
               </span>
 
-              <span onclick="window.open('{{ site.data.main_info.google_scholar }}')" style="cursor: pointer; margin-right: 20px;">
+              <span onclick="window.open('{{ site.data.main_info.google_scholar }}')" style="cursor: pointer;">
                 <i class="ai fa ai-google-scholar-square" aria-hidden="true" style="font-size: 4rem;"></i>
               </span>
 
-              <span onclick="window.open('{{ site.data.main_info.github }}')" style="cursor: pointer; margin-right: 20px;">
+              <span onclick="window.open('{{ site.data.main_info.github }}')" style="cursor: pointer;">
                 <i class="fa fa-github-square" aria-hidden="true" style="font-size: 4rem;"></i>
               </span>
 
-              <span onclick="window.open('{{ site.data.main_info.linkedin }}')" style="cursor: pointer; margin-right: 20px;">
+              <span onclick="window.open('{{ site.data.main_info.linkedin }}')" style="cursor: pointer;">
                 <i class="fa fa-linkedin-square" aria-hidden="true" style="font-size: 4rem;"></i>
               </span>
 
-              <span onclick="window.open('{{ site.data.main_info.twitter }}')" style="cursor: pointer; margin-right: 20px;">
+              <span onclick="window.open('{{ site.data.main_info.twitter }}')" style="cursor: pointer;">
                 <svg class="fa" aria-hidden="true" viewBox="0 0 448 448" style="height: 3.43rem; vertical-align: -0.29rem;"><path fill="currentColor" fill-rule="evenodd" d="M400 0H48C21.5 0 0 21.5 0 48v352c0 26.5 21.5 48 48 48h352c26.5 0 48-21.5 48-48V48c0-26.5-21.5-48-48-48zM299.9 104.7h40.5L252 205.8l104 137.5h-81.5l-63.8-83.4-73 83.4H97.2l94.6-108.1L92 104.7h83.5l57.7 76.3zM285.7 319.1h22.4L163.3 127.6h-24z"/></svg>
               </span>
             </p>
