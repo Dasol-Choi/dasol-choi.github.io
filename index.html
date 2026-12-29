@@ -112,24 +112,37 @@ layout: default
 
 <!-- ========== PUBLICATIONS ========== -->
 <div class="docs-section" id="publications">
-  <h4>Publications</h4>
+  <h4>Selected Publications</h4>
   <h6><b><i>(* indicates equal contribution, &dagger; corresponding author)</i></b>&nbsp;&nbsp;·&nbsp;&nbsp;For the complete list, see my <a href="{{ site.data.main_info.google_scholar }}" target="_blank">Google Scholar</a>.</h6>
 
   {% assign selected_papers = site.data.publications.papers | where: "selected", "y" %}
-
-  <h5 style="font-size: 2.0rem;">Conference &amp; Journal Papers</h5>
-  {% for paper in selected_papers %}
-    {% if paper.venue != "Under review" %}
-      {% include paper.html paper=paper %}
-    {% endif %}
+  {% assign featured_papers = selected_papers | where: "featured", true %}
+  {% for paper in featured_papers %}
+    {% include paper.html paper=paper %}
   {% endfor %}
 
-  <h5 style="font-size: 2.0rem;">Preprints</h5>
-  {% for paper in selected_papers %}
-    {% if paper.venue == "Under review" %}
-      {% include paper.html paper=paper %}
-    {% endif %}
-  {% endfor %}
+  {% if selected_papers.size > featured_papers.size %}
+    <details class="more-publications">
+      <summary>
+        <span class="show-all">Show all publications ({{ selected_papers.size }})</span>
+        <span class="show-fewer">Show fewer publications</span>
+      </summary>
+
+      <h5 style="font-size: 2.0rem;">Other Conference &amp; Journal Papers</h5>
+      {% for paper in selected_papers %}
+        {% unless paper.featured or paper.venue == "Under review" %}
+          {% include paper.html paper=paper %}
+        {% endunless %}
+      {% endfor %}
+
+      <h5 style="font-size: 2.0rem;">Preprints</h5>
+      {% for paper in selected_papers %}
+        {% if paper.venue == "Under review" %}
+          {% include paper.html paper=paper %}
+        {% endif %}
+      {% endfor %}
+    </details>
+  {% endif %}
 </div>
 
 <!-- ========== SERVICE ========== -->
@@ -144,13 +157,13 @@ layout: default
   <div class="paper">
     <p class="title"><b>GRAIL-V Workshop @ CVPR 2027<b style="float:right;">Jun. 2027</b></b></p>
     <p><b>Co-Organizer</b></p>
-    <p>Grounded Retrieval &amp; Agentic Intelligence for Vision-Language — From Understanding to Action (Seattle, USA).</p>
+    <p>Grounded Retrieval &amp; Agentic Intelligence for Vision-Language — From Understanding to Action.</p>
   </div>
 
   <div class="paper">
     <p class="title"><b><a href="https://craft-2027.github.io/" target="_blank">CRAFT Workshop @ COLING 2027</a><b style="float:right;">May 2027</b></b></p>
     <p><b>Co-Organizer</b></p>
-    <p>Curation, Reproducibility, and Accountability for Training Foundation Models (Macau, China).</p>
+    <p>Curation, Reproducibility, and Accountability for Training Foundation Models.</p>
   </div>
 
   <div class="paper">
